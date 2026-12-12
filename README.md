@@ -1,11 +1,5 @@
 # Assignment 4: AutoML (Genetic Algorithm and Bayesian Optimization)
 
-Jiashu Huang, December 2026. The full write-up with figures is in `report.pdf` (9 pages, Letter, 12 pt, 1-inch margins).
-
-- **GitHub username:** gnauhuhsaij
-- **Repository name:** RL-HW4
-- **Link:** <https://github.com/gnauhuhsaij/RL-HW4>
-
 This tunes the mini-batch size B ∈ [16, 1024] and the hidden activation ∈ {relu, sigmoid, tanh} of a 784-128-10 MLP. The MLP is trained with SGD (lr 0.1) on the digits subset of FEMNIST, and the goal is to maximize validation macro-F1. The 80/20 train/validation split is stratified. The test set is used only for the final scores.
 
 | method       | chosen B, activation | val F1 | test F1 | trainings |
